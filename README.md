@@ -63,7 +63,7 @@ It uses Docker for building and GitHub Actions for publishing
   <a href="https://www.linkedin.com/in/daniel-negreiros-64aa4729/" target="_blank">
     <img height="40" src="imgs/linkedin.svg" alt="LinkedIn" />
   </a>
-  <a href="https://medium.com/@danielnegreirosb" target="_blank">
-    <img height="40" src="imgs/medium.svg" alt="Medium" />
+  <a href="https://danielnegreiros.github.io/thinking-tech/" target="_blank">
+    <img height="40" src="imgs/thinking-tech-logo.svg" alt="Page" />
   </a>
 </p>
