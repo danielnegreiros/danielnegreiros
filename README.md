@@ -64,6 +64,6 @@ It uses Docker for building and GitHub Actions for publishing
     <img height="40" src="imgs/linkedin.svg" alt="LinkedIn" />
   </a>
   <a href="https://danielnegreiros.github.io/thinking-tech/" target="_blank">
-    <img height="40" src="imgs/thinking-tech-logo.svg" alt="Page" />
+    <img height="40" src="imgs/medium.svg" alt="Page" />
   </a>
 </p>
